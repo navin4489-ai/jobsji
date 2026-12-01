@@ -13,7 +13,7 @@
     "verify": "node scripts/verify-dist.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.4.0",
+    "@astrojs/sitemap": "^3.7.6",
     "astro": "^5.13.0"
   },
   "devDependencies": {
